@@ -6,11 +6,14 @@ Soy desarrollador de software desde hace unos 5 años, amante de probar/jugar co
 </p><p align="justify">
 Como líder del equipo, debo realizar la conducción del equipo, vigilando que las actividades sean reportadas y terminadas según lo planeado, además de solucionar dudas con respecto a las mismas y hacer saber a cada integrante la importancia de su aporte al equipo.
 </p>
-## Akane
+## Jarvein Mauricio Rivera (Akane)
 **Líder de Arquitectura**  
-Biografía...
 <p align="justify">
-Tengo la gran responsabilidad de analizar, diseñar y garantizar el correcto desarrollo de la línea de producto así como analizar los requerimientos de variabilidad de la misma contra la arquitectura que se plantee.
+Ingeniero de Sistemas de la Universidad del Cauca, que en el 2009 decidió viajar a la ciudad de Bogotá porque quería hacer una carrera como desarrollador, cosa que no es fácil de lograr en otras ciudades ya que en ese entonces el desarrollo se percibía como algo temporal o transitorio y por lo tanto no lo valoraban o pagaban como es debido. Con el tiempo logré posicionarme en el areá de desarrollo y participé de varios proyectos, sobre todo con entidades públicas (Ministerio de Minas, IDEAM, Alcaldías, Gobernación de Cundinamarca, Superfinanciera, IDIPROM, entre otras). Mi experiencia se basa en los lenguajes Java, C# y Javascript, nunca me ha gustado usar frameworks (prefiero construirlos) y la lógica de negocio y backend son mi pasión.
+
+Actualmente trabajo como desarrollador Backend de Bizagi haciendo release del producto en su versión Java, C# y algunos componentes en NodeJS. Mi meta es lograr ganarme la vida desarrollando la mayor cantidad de años posible, ésto me gusta mucho, y por ahora no quiero hacer otra cosa.
+
+Como arquitecto del equipo tengo la gran responsabilidad de analizar, diseñar y garantizar el correcto desarrollo de la línea de producto así como analizar los requerimientos de variabilidad de la misma contra la arquitectura que se plantee.
 </p>
 ## Fernando Arruza Hedman
 <img src="https://github.com/SPL-201710/estampa.la/blob/Resources/Resources/Photos/2016-04-18%2021.37.43.jpg" width="200">&nbsp;&nbsp;&nbsp;&nbsp;**Líder de Desarrollo de Productos**
