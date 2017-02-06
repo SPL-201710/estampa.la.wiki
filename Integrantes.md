@@ -1,4 +1,5 @@
 ## Jose Alvarez 
+<img src="https://github.com/SPL-201710/estampa.la/blob/Resources/Resources/Photos/Screen%20Shot%202017-02-05%20at%208.31.03%20PM.png"><br/>
 **Líder de Equipo**
 <p align="justify">
 Soy desarrollador de software desde hace unos 5 años, amante de probar/jugar con nuevas tecnologías para mantenerme a la vanguardia y actualizado en todos los ámbitos.
