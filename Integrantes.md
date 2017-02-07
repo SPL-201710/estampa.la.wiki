@@ -26,6 +26,7 @@ Graduado en 2007 de Ingeniería Informática de la CUJAE, La Habana, Cuba. En lo
 Como líder de desarrollo de equipos estoy encargado de Liderar el proceso de definición, configuración y derivación de un producto concreto construido a partir de los activos de la línea.
 </p>
 ## Jorge Perea
+<img src="https://github.com/SPL-201710/estampa.la/blob/Resources/Resources/Photos/foto-jorge.png" width=200><br/>
 **Líder de Desarrollo de Activos**
 <p align="justify">
 Mi responsabilidad es liderar la construcción (diseño e implementación) de los artefactos de la línea en la ingeniería del dominio. 
