@@ -1,1 +1,0 @@
-[Project Presentation](https://github.com/SPL-201710/estampa.la/blob/Resources/Resources/Photos/Estampa.la.pdf "Presentation")
