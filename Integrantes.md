@@ -7,7 +7,8 @@ Soy desarrollador de software desde hace unos 5 años, amante de probar/jugar co
 Como líder del equipo, debo realizar la conducción del equipo, vigilando que las actividades sean reportadas y terminadas según lo planeado, además de solucionar dudas con respecto a las mismas y hacer saber a cada integrante la importancia de su aporte al equipo.
 </p>
 ## Jarvein Mauricio Rivera (Akane)
-**Líder de Arquitectura**  
+<img src="https://github.com/SPL-201710/estampa.la/blob/Resources/Resources/Photos/akane-min_Easy-Resize.com.jpg" width=200><br/>
+**Líder de Arquitectura** 
 <p align="justify">
 Ingeniero de Sistemas de la Universidad del Cauca, que en el 2009 decidió viajar a la ciudad de Bogotá porque quería hacer una carrera como desarrollador, cosa que no es fácil de lograr en otras ciudades ya que en ese entonces el desarrollo se percibía como algo temporal o transitorio y por lo tanto no lo valoraban o pagaban como es debido. Con el tiempo logré posicionarme en el areá de desarrollo y participé de varios proyectos, sobre todo con entidades públicas (Ministerio de Minas, IDEAM, Alcaldías, Gobernación de Cundinamarca, Superfinanciera, IDIPROM, entre otras). Mi experiencia se basa en los lenguajes Java, C# y Javascript, nunca me ha gustado usar frameworks (prefiero construirlos) y la lógica de negocio y backend son mi pasión.</p>
 <p align="justify">
