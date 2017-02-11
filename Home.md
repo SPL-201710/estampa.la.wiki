@@ -10,6 +10,6 @@ Es una plataforma web para la compra de camisetas estampadas. Usuarios comprador
 
 [Integrantes](https://github.com/SPL-201710/estampa.la/wiki/Integrantes)  
 [Familia de Productos](https://github.com/SPL-201710/estampa.la/wiki/Familia-de-Productos)  
-[Componente específico del Grupo](https://github.com/SPL-201710/estampa.la/wiki/Componente-espec%C3%ADfico-del-Grupo) 
+[Componente específico del Grupo](https://github.com/SPL-201710/estampa.la/wiki/Componente-espec%C3%ADfico-del-Grupo)  
 [Metodología de Desarrollo](https://github.com/SPL-201710/estampa.la/wiki/Metodolog%C3%ADa)  
 [Calendario de actividades](https://github.com/SPL-201710/estampa.la/wiki/Calendario-de-actividades)
