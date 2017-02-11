@@ -1,0 +1,7 @@
+## TARJETA DE REGALO
+
+### Adquirir Tarjeta de Regalo
+> <p align="justify">Yo como Usuario del Sistema quisiera poder adquirir una TARJETA DE REGALO para obsequiarla a otra persona que puede estar o no registrada en el sistema. El monto de la tarjeta es variable por lo que se establece en el momento de comprarla y el pago siempre se realizará en línea (PSE, Tarjeta de Crédito, etc). Como el usuario que recibe la tarjeta de regalo no necesariamente debe ser un usuario del sistema, se en enviará la notificación a su correo electrónico que debe ser conocido por quién realiza el obsequio. Las tarjetas no pueden ser redimidas para obtener dinero y no tienen vigencia limitada.</p>
+
+### Pago utilizando la Tarjeta de Regalo
+> <p align="justify">Yo como Usuario del Sistema quisiera poder pagar las camisetas estampadas que decida comprar utilizando una TARJETA DE REGALO que me haya obsequiado otro usuario. En caso de que la compra SUPERE el monto de la tarjeta, se debe solicitar la cancelación del saldo con otra forma de pago por tanto el uso de la tarjeta se tomará como un abono a la compra. En caso de que la tarjeta NO SUPERE el monto de la compra el saldo quedará en la tarjeta para ser utilizado en futuras compras. Cuando sea consumido todo el cupo de la tarjeta esta dejará de estar activa.</p> 
