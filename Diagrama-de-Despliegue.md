@@ -1,1 +1,1 @@
-### Diagrama de Despliegue
+![](https://github.com/SPL-201710/estampa.la/blob/Resources/Diagrams/diagrama_de_despliegue.jpeg)
