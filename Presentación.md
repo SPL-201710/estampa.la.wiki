@@ -1,0 +1,1 @@
+<a href="https://github.com/SPL-201710/estampa.la/blob/Resources/Resources/Photos/Estampa.la-2.pdf">Ver Presentación</a>
