@@ -9,7 +9,9 @@ Nombre del Proyecto
 Es una plataforma web para la compra de camisetas estampadas. Usuarios compradores se registran en nuestra plataforma para poder acceder al amplio catalogo de diseños de todos los estilos, los cuales han sido creados por artistas afiliados a la plataforma.
 
 [Integrantes](https://github.com/SPL-201710/estampa.la/wiki/Integrantes)  
+[Presentación](https://github.com/SPL-201710/estampa.la/wiki/Presentaci%C3%B3n)  
 [Familia de Productos](https://github.com/SPL-201710/estampa.la/wiki/Familia-de-Productos)  
+[Canvas](https://github.com/SPL-201710/estampa.la/wiki/Canvas)  
 [Componente específico del Grupo](https://github.com/SPL-201710/estampa.la/wiki/Componente-espec%C3%ADfico-del-Grupo)  
 [Actores y Casos de Uso](https://github.com/SPL-201710/estampa.la/wiki/Actores-y-Casos-de-Uso)  
 [Diagrama de Componentes](https://github.com/SPL-201710/estampa.la/wiki/Diagrama-de-Componentes)  
