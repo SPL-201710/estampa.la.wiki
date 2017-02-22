@@ -10,4 +10,4 @@
 ## Componente: Report
 ![](https://github.com/SPL-201710/estampa.la/blob/Resources/Diagrams/classesReports.jpg)
 ## Componente: Users
-![](https://github.com/SPL-201710/estampa.la/blob/Resources/Diagrams/class_users.png)
+![](https://github.com/SPL-201710/estampa.la/blob/Resources/Diagrams/class_users.jpg)
