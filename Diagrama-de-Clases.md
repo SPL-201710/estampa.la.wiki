@@ -1,4 +1,4 @@
-## Componente: Product 
+## Componente: Catalog
 ![](https://github.com/SPL-201710/estampa.la/blob/Resources/Diagrams/classesProduct01.jpg)
 ![](https://github.com/SPL-201710/estampa.la/blob/Resources/Diagrams/classesProduct02.jpg)
 ![](https://github.com/SPL-201710/estampa.la/blob/Resources/Diagrams/classesProduct03.jpg)
