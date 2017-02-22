@@ -1,11 +1,23 @@
 ## Actores
-
 ![](https://github.com/SPL-201710/estampa.la/blob/Resources/Diagrams/Actors.jpg)
 
-## Casos de Uso Misionales
+## Diagrama de Paquetes de Casos de Usos
+![](https://github.com/SPL-201710/estampa.la/blob/Resources/Diagrams/PaquetesCU.jpg)
 
-![](https://github.com/SPL-201710/estampa.la/blob/Resources/Diagrams/Primary%20Use%20Cases.jpg)
+## Paquete: Authentication
+![](https://github.com/SPL-201710/estampa.la/blob/Resources/Diagrams/01_AuthenticationCU.jpg)
 
-## Casos de Uso de Soporte
+## Paquete: Catalog
+![](https://github.com/SPL-201710/estampa.la/blob/Resources/Diagrams/02_CatalogCU.jpg)
 
-![](https://github.com/SPL-201710/estampa.la/blob/Resources/Diagrams/Secundary%20Use%20Case.jpg)
+## Paquete: Payment
+![](https://github.com/SPL-201710/estampa.la/blob/Resources/Diagrams/03_PaymentCU.jpg)
+
+## Paquete: Reports
+![](https://github.com/SPL-201710/estampa.la/blob/Resources/Diagrams/04_Reports.jpg)
+
+## Paquete: ShoppingCart
+![](https://github.com/SPL-201710/estampa.la/blob/Resources/Diagrams/05_ShoppingCartCU.jpg)
+
+## Paquete: Users
+![](https://github.com/SPL-201710/estampa.la/blob/Resources/Diagrams/06_UsersCU.jpg)
