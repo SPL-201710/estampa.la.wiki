@@ -7,8 +7,8 @@
 ## Componente: ShoppingCart
 ![](https://github.com/SPL-201710/estampa.la/blob/Resources/Diagrams/ciclo%2002/componentes_shoppingcart_v2.jpg)
 ## Componente: Payment
-![](https://github.com/SPL-201710/estampa.la/blob/Resources/Diagrams/classesPayment.jpg)
+![](https://github.com/SPL-201710/estampa.la/blob/Resources/Diagrams/ciclo%2002/componentes_payment_v2.jpg)
 ## Componente: Report
-![](https://github.com/SPL-201710/estampa.la/blob/Resources/Diagrams/componentReport.jpg)
+![](https://github.com/SPL-201710/estampa.la/blob/Resources/Diagrams/ciclo%2002/componentes_report_v2.jpg)
 ## Componente: Users
-![](https://github.com/SPL-201710/estampa.la/blob/Resources/Diagrams/components_users.jpg)
+![](https://github.com/SPL-201710/estampa.la/blob/Resources/Diagrams/ciclo%2002/component_users_v2.jpg)
