@@ -1,18 +1,37 @@
 # Elementos Comunes
 
-* Compra de producto por parte de cliente
-* Oferta de producto por parte de autores (o personas que quieran ofrecer productos)
-* Catálogo de productos
-* Manejo de perfil de usuarios (Edición)
-* Registro de usuarios
-* Autenticación de usuarios
-* Checkout de compra y facturación
+* Registrar usuario
+* Editar perfil
+* Autenticar usuario con sistema
+* Cambiar contraseña
+* Consultar información básica de la estampa
+* Configurar camiseta
+* Navegar catálogo
+* Pagar por PSE
+* Agregar camiseta al carrito de compras
+* Modificar carrito de compras
+* Comprar
+* Generar factura
+* Eliminar estampa
+* Publicar estampa
+* Gestionar roles
+* Gestionar temas
+* Gestionar tallas
+* Gestionar materiales
+* Gestionar colores
+* Gestionar estilos
 
 # Elementos Variables
 
-* Productos ofrecidos 
-* Canal de acceso a la plataforma (Autenticación a través de login con redes sociales)
-* Configuración de producto para la compra
-* Navegación de catálogo
-* Formas de pago (Baloto, pse, payu)
-* Consultar información de productos (presentación)
+* Autenticar usuario  con redes sociales
+* Calificar estampa
+* Consultar información detallada de la estampa
+* Compartir camiseta en redes sociales
+* Pagar con tarjeta de crédito
+* Adquirir con tarjeta de regalo
+* Pagar con tarjeta de regalo
+* Compartir estampa en redes sociales
+* Reclasificar estampa
+* Consultar estado de ventas
+* Consultar ventas por usuario
+* Consultar estampas por rating
