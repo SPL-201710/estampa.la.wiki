@@ -5,7 +5,7 @@
 ## Componente: Catalog
 ![](https://github.com/SPL-201710/estampa.la/blob/Resources/Diagrams/ciclo%2002/componentes_catalog_v2.jpg)
 ## Componente: ShoppingCart
-![](https://github.com/SPL-201710/estampa.la/blob/Resources/Diagrams/componentShopC_Payment.jpg)
+![](https://github.com/SPL-201710/estampa.la/blob/Resources/Diagrams/ciclo%2002/componentes_shoppingcart_v2.jpg)
 ## Componente: Payment
 ![](https://github.com/SPL-201710/estampa.la/blob/Resources/Diagrams/classesPayment.jpg)
 ## Componente: Report
