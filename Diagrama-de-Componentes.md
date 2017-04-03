@@ -2,7 +2,8 @@
 ![](https://github.com/SPL-201710/estampa.la/blob/Resources/Diagrams/ciclo%2002/componentes_general_v2.jpg)
 ## Estructura Interna de los Componentes:
 ![](https://github.com/SPL-201710/estampa.la/blob/Resources/Diagrams/ciclo%2002/componentes_general_modulos_v2.jpg)
-
+## Componente: Catalog
+![](https://github.com/SPL-201710/estampa.la/blob/Resources/Diagrams/ciclo%2002/componentes_catalog_v2.jpg)
 ## Componente: ShoppingCart
 ![](https://github.com/SPL-201710/estampa.la/blob/Resources/Diagrams/componentShopC_Payment.jpg)
 ## Componente: Payment
