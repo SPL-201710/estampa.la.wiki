@@ -1,0 +1,1 @@
+![](https://github.com/SPL-201710/estampa.la/blob/Resources/Diagrams/ciclo%2002/estampala_variabilidad.png)
