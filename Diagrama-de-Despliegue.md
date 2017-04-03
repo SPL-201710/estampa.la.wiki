@@ -1,1 +1,1 @@
-![](https://github.com/SPL-201710/estampa.la/blob/Resources/Diagrams/diagrama_de_despliegue.jpeg)
+![](https://github.com/SPL-201710/estampa.la/blob/Resources/Diagrams/ciclo%2002/diagrama_despliegue_v2.jpg)
