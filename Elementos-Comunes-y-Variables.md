@@ -1,4 +1,4 @@
-# Elementos Comunes
+# Elementos Comunes (CORE)
 
 * Registrar usuario
 * Editar perfil
