@@ -1,4 +1,8 @@
 ## Vista General
+![](https://github.com/SPL-201710/estampa.la/blob/Resources/Diagrams/ciclo%2002/componentes_ppal.jpg)
+## Estampala-client
+![](https://github.com/SPL-201710/estampa.la/blob/Resources/Diagrams/ciclo%2002/componentes-client.jpg)
+## Estampala-server
 ![](https://github.com/SPL-201710/estampa.la/blob/Resources/Diagrams/ciclo%2002/componentes_general_v2.jpg)
 ## Estructura Interna de los Componentes:
 ![](https://github.com/SPL-201710/estampa.la/blob/Resources/Diagrams/ciclo%2002/componentes_general_modulos_v2.jpg)
