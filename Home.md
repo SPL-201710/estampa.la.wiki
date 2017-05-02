@@ -21,3 +21,4 @@ Es una plataforma web para la compra de camisetas estampadas. Usuarios comprador
 [Diagrama de Despliegue](https://github.com/SPL-201710/estampa.la/wiki/Diagrama-de-Despliegue)  
 [Metodología de Desarrollo](https://github.com/SPL-201710/estampa.la/wiki/Metodolog%C3%ADa)  
 [Calendario de actividades](https://github.com/SPL-201710/estampa.la/wiki/Calendario-de-actividades)
+[Retroespectivas](https://github.com/SPL-201710/estampa.la/wiki/Retroespectivas)
